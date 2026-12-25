@@ -9,7 +9,7 @@ import { useEffect } from "react";
  * 横に並んだもの（カードなど）は、画面の左からの位置に応じて少しずつ遅らせる。
  * 「もっと見る」で後から増えたカードにも効くよう、DOM の追加も見張る。
  */
-const TARGETS = ".rise, .reveal, .reveal-fade, .draw-top, .wipe, .slide-in, .pop-num";
+const TARGETS = ".rise, .reveal, .reveal-fade, .draw-top, .wipe, .slide-in, .pop-num, .iv-in";
 
 export function RevealObserver() {
   const pathname = usePathname();

@@ -13,5 +13,5 @@ const Agentation =
     : null;
 
 export function DevFeedback() {
-  return Agentation ? <Agentation appName="ホイッスル" /> : null;
+  return Agentation ? <Agentation appName="バディ" /> : null;
 }

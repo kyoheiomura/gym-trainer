@@ -35,7 +35,8 @@ function formatIssues(file: string, error: z.ZodError) {
 
 /** 全コンテンツを読み、検証する。1件でも不正があれば全件まとめて例外にする */
 export function loadContent(): Store {
-  if (cache) return cache;
+  // 開発中は毎回読み直す（記事を書き換えたら、再読み込みだけで画面に出るように）
+  if (cache && process.env.NODE_ENV !== "development") return cache;
   const errors: string[] = [];
 
   const venues: VenueEntry[] = [];
@@ -67,7 +68,7 @@ export function loadContent(): Store {
         errors.push(`${rel}\n  - venues: content/gym/${c.slug}.yaml がない`);
       }
     }
-    if (!fs.existsSync(path.join(PUBLIC_DIR, s.photo.src))) {
+    if (s.photo && !fs.existsSync(path.join(PUBLIC_DIR, s.photo.src))) {
       errors.push(`${rel}\n  - photo.src: public${s.photo.src} がない`);
     }
     trainer.push({ ...s, body: content, file });

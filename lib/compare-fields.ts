@@ -95,7 +95,7 @@ export const COMPARE_GROUPS: CompareGroup[] = [
         kind: "long",
         get: (d) =>
           [
-            `体験 ${yen(d.compare.price.trial)}`,
+            d.compare.price.trial !== undefined ? `体験 ${yen(d.compare.price.trial)}` : "体験 なし",
             `通常 1回 ${yen(d.compare.price.regular)}`,
             d.compare.price.admission !== undefined ? `入会金 ${yen(d.compare.price.admission)}` : undefined,
             d.compare.price.note,

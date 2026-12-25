@@ -1,0 +1,25 @@
+slug: rays-gym-kawagoe-acacia
+name: Rays GyM 川越アカシア通り店
+nameKana: れいず じむ かわごえあかしあどおりてん
+kind: パーソナルジム
+address:
+  prefSlug: saitama
+  citySlug: kawagoe
+  line: 脇田町33-2                # 公式サイトの表記（〒350-1122）
+  building: 高橋ビル 2F
+stations:
+  - line: 東武東上線・JR川越線
+    name: 川越
+    walkMin: 3                    # 要確認: 仮の数字。公式サイトに店舗ごとの徒歩分数の記載なし
+hours:
+  # 公式サイト「平日 10:00〜23:00／休日・祝日 10:00〜23:00、年中無休」
+  - days: [月, 火, 水, 木, 金, 土, 日, 祝]
+    open: "10:00"
+    close: "23:00"
+hoursNote: 年中無休。予約は公式サイトのフォームか LINE から。川越店も利用できる
+booking:
+  url: https://www.raysgym.jp/raysgymcontact
+  line: https://lin.ee/93KPZ6q
+  phone: 049-292-9111             # 公式サイトでは川越店と同じ番号（要確認）
+features: [ウェア・タオルの貸し出し]   # 公式サイト: ウェア・シューズ・タオルを無料で貸し出し。シャワー・個室は記載なし（要確認）
+verifiedAt: 2026-12-24
