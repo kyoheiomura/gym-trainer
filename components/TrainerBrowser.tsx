@@ -6,7 +6,7 @@
  * 最初の描画は条件なし＝静的 HTML と同じ。
  */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { SampleNote, TrainerCard } from "@/components/TrainerCard";
+import { TrainerCard } from "@/components/TrainerCard";
 import { CheckIcon, SearchIcon, SlidersIcon } from "@/components/icons";
 import { PAGE_SIZE } from "@/data/site";
 import { GOALS, PURPOSES } from "@/data/vocab";
@@ -275,7 +275,6 @@ export function TrainerBrowser({ people, areas }: { people: TrainerSummary[]; ar
           ))}
         </ul>
       )}
-      {results.length > 0 && <SampleNote className="mt-8" />}
 
       {results.length > limit && (
         <p className="mt-10 text-center">

@@ -38,9 +38,13 @@ export const PREFECTURES: Prefecture[] = [
   pref(8, "ibaraki", "茨城県", "kanto"),
   pref(9, "tochigi", "栃木県", "kanto"),
   pref(10, "gunma", "群馬県", "kanto"),
-  pref(11, "saitama", "埼玉県", "kanto"),
+  pref(11, "saitama", "埼玉県", "kanto", [
+    { slug: "saitama-omiya", name: "さいたま市大宮区", code: 11103 },
+    { slug: "kawagoe", name: "川越市", code: 11201 },
+  ]),
   pref(12, "chiba", "千葉県", "kanto"),
   pref(13, "tokyo", "東京都", "kanto", [
+    { slug: "chuo", name: "中央区", code: 13102 },
     { slug: "minato", name: "港区", code: 13103 },
     { slug: "setagaya", name: "世田谷区", code: 13112 },
     { slug: "shibuya", name: "渋谷区", code: 13113 },
@@ -65,7 +69,7 @@ export const PREFECTURES: Prefecture[] = [
   pref(25, "shiga", "滋賀県", "kinki"),
   pref(26, "kyoto", "京都府", "kinki"),
   pref(27, "osaka", "大阪府", "kinki", [{ slug: "osaka-kita", name: "大阪市北区", code: 27127 }]),
-  pref(28, "hyogo", "兵庫県", "kinki"),
+  pref(28, "hyogo", "兵庫県", "kinki", [{ slug: "himeji", name: "姫路市", code: 28201 }]),
   pref(29, "nara", "奈良県", "kinki"),
   pref(30, "wakayama", "和歌山県", "kinki"),
 

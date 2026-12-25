@@ -21,6 +21,7 @@ export function TrainerCard({ s, headingLevel = "h3", priority, large = false }:
   return (
     <article className="group relative flex h-full flex-col">
       <div className={`wipe relative overflow-clip bg-rubber ${large ? "aspect-[4/5] min-[1024px]:aspect-auto min-[1024px]:flex-1" : "aspect-[4/5]"}`}>
+        {s.photo && (
         <span className="zoom-in absolute inset-0 block">
         <Image
           src={s.photo.src}
@@ -31,6 +32,7 @@ export function TrainerCard({ s, headingLevel = "h3", priority, large = false }:
           className="object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.05]"
         />
         </span>
+        )}
         <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/0 to-black/10" />
         <p aria-hidden="true" className={`absolute top-4 left-4 font-num leading-[0.9] font-light tracking-[0.04em] text-white uppercase min-[768px]:top-5 min-[768px]:left-5 text-[clamp(2.25rem,3.6vw,3rem)]`}>
           {en.map((e) => (
@@ -55,7 +57,8 @@ export function TrainerCard({ s, headingLevel = "h3", priority, large = false }:
           <Heading className="shrink-0 text-[0.9375rem] font-bold">
             <Link href={`/trainer/${s.slug}/`} className="after:absolute after:inset-0 after:content-[''] group-hover:underline">
               {s.name}
-              <span className="sr-only">さんのインタビューを読む</span>
+              <span className="ml-1 text-[0.8125rem] font-normal">さん</span>
+              <span className="sr-only">のインタビューを読む</span>
             </Link>
           </Heading>
           <p className="text-right text-[0.75rem] leading-[1.6] opacity-70">
@@ -85,20 +88,6 @@ export function TrainerGrid({
           </li>
         ))}
       </ul>
-      <SampleNote />
     </>
-  );
-}
-
-/**
- * いま載っているトレーナーは掲載イメージ用の架空の人物なので、カードの一覧の下に必ず添える。
- * 白地・夜の面のどちらでも読めるよう、文字色は親から受け継いで薄くする。
- * 実際の取材記事に入れ替えたら、このコンポーネントごと消す。
- */
-export function SampleNote({ className = "mt-10" }: { className?: string }) {
-  return (
-    <p className={`${className} text-[0.8125rem] leading-[1.9] tracking-[0.04em] opacity-60`}>
-      ※ 掲載イメージです。トレーナーとジムは架空のもので、写真はAIで作成しています。
-    </p>
   );
 }

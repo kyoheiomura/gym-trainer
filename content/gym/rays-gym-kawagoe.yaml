@@ -1,0 +1,28 @@
+slug: rays-gym-kawagoe
+name: Rays GyM 川越店
+nameKana: れいず じむ かわごえてん
+kind: パーソナルジム
+address:
+  prefSlug: saitama
+  citySlug: kawagoe
+  line: 菅原町24-5                # 公式サイトの表記（〒350-0046）
+  building: KonomiGobankan 101
+stations:
+  - line: 東武東上線・JR川越線
+    name: 川越
+    walkMin: 3                    # 公式サイトの見出し「川越駅徒歩3分」。別の掲載では徒歩6分とも（要確認）
+  - line: 西武新宿線
+    name: 本川越
+    walkMin: 10                   # 要確認: 公式サイトに記載なし。外部の掲載（FitMap）から
+hours:
+  # 公式サイト「平日 10:00〜23:00／休日・祝日 10:00〜23:00、年中無休」
+  - days: [月, 火, 水, 木, 金, 土, 日, 祝]
+    open: "10:00"
+    close: "23:00"
+hoursNote: 年中無休。予約は公式サイトのフォームか LINE から。川越アカシア通り店も利用できる
+booking:
+  url: https://www.raysgym.jp/raysgymcontact
+  line: https://lin.ee/93KPZ6q
+  phone: 049-292-9111
+features: [ウェア・タオルの貸し出し]   # 公式サイト: ウェア・シューズ・タオルを無料で貸し出し。専用の駐車場はなし（徒歩1分以内にコインパーキング）。シャワー・個室は記載なし（要確認）
+verifiedAt: 2026-12-24

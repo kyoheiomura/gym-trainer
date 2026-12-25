@@ -33,8 +33,13 @@ export const TrainerSchema = z
     slug,
     name: text(20),
     nameKana: kana,
-    photo: PhotoSchema,
+    /** 写真。受け取るまでは書かなくてよい（書かないと、記事の頭とカードは写真なしで出る） */
+    photo: PhotoSchema.optional(),
     catchphrase: text(32),
+    /** 記事の題。その人ならではの言葉や経歴と、場所・教えていることを入れる。無ければ catchphrase を出す */
+    headline: text(60).optional(),
+    /** 題の下に添える一文 */
+    subhead: text(90).optional(),
     /** 記事の冒頭に置く導入文。編集部の言葉で、どんな人・どんな場所かを紹介する */
     lead: text(400).optional(),
     purposes: z.array(z.enum(PURPOSE_SLUGS)).min(1),
@@ -69,7 +74,7 @@ export const TrainerSchema = z
         goals: z.array(z.enum(GOAL_SLUGS)).min(1).max(5),
         notFor: text(80),
         gender: z.enum(["女性", "男性"]).optional(),
-        price: z.object({ trial: yen, regular: yen, admission: yen.optional(), note: text(60).optional() }),
+        price: z.object({ trial: yen.optional(), regular: yen, admission: yen.optional(), note: text(60).optional() }),
       })
       .strict(),
 

@@ -67,7 +67,7 @@ export type TrainerSummary = {
   name: string;
   nameKana: string;
   catchphrase: string;
-  photo: { src: string; alt: string };
+  photo?: { src: string; alt: string };
   purposes: Trainer["purposes"];
   purposesLabel: string;
   purposeLabels: string[];
